@@ -1,16 +1,61 @@
-# React + Vite
+# Custom Alert Buttons in React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
+This project demonstrates how to build reusable React components using **props**, the **children prop**, and **event handlers**.  
+A Toolbar component renders multiple AlertButton components, each triggering a different alert message when clicked.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎯 Objectives
+- Practice passing data using props
+- Understand and use the `children` prop
+- Implement event handling with `onClick`
+- Demonstrate normal and edge test cases
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧱 Project Structure
+src/
+├── AlertButton.jsx # Reusable button component
+├── Toolbar.jsx # Contains all test cases
+├── App.jsx # Main app layout
+├── main.jsx # Entry point
+└── index.css # Styling
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ⚙️ Features
+- Reusable `AlertButton` component
+- Dynamic alert messages
+- Toolbar with multiple buttons
+- Styled UI for better presentation
+
+---
+
+## 🧪 Test Cases
+
+### ✅ Normal Cases
+| Test Case | Button | Expected Output |
+|----------|--------|----------------|
+| 1 | Play | "Playing music" |
+| 2 | Upload | "Uploading file" |
+| 3 | Delete | "Item deleted" |
+
+### ⚠️ Edge Cases
+| Test Case | Button | Expected Output |
+|----------|--------|----------------|
+| 4 | Empty Message | Blank alert |
+| 5 | Long Message | Displays full long text |
+| 6 | Special Characters | Displays symbols correctly |
+
+---
+
+## 🚀 How to Run
+
+```bash
+npm install
+npm run dev`
+
+Then open:
+http://localhost:5173
